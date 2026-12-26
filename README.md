@@ -5,7 +5,7 @@ Seeking Summer 2027 data science, data analyst and ML internships.
 
 **Featured project**
 
-[**Apple Health Step Analysis**](https://github.com/nweger05/apple-health-step-analysis): I built a five-step Python pipeline to study 14 months of my own step data. My work schedule, not the weather, explained most of my active months, and work days added about 2,966 steps (95% CI: 2,284–3,634).
+[**Apple Health Step Analysis**](https://github.com/nweger05/apple-health-step-analysis): I built a five-step Python pipeline to study 14 months of my own step data. My work schedule, not the weather, explained most of the link between warm days and extra steps. Work days added about 2,966 steps (95% CI: 2,284–3,634).
 
 **Tools:** Python (pandas, scikit-learn, statsmodels), R (tidyverse), SQL, Tableau
 
