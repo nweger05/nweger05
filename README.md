@@ -3,11 +3,9 @@
 Data Science & Analytics senior at UMSL (CS concentration), graduating December 2027.
 Seeking Summer 2027 data science, data analyst and ML internships.
 
-**Projects**
+**Featured project**
 
-- [Apple Health Step Analysis](https://github.com/nweger05/apple-health-step-analysis): a five-step Python pipeline and
-  426 days of my own data show my job, not the weather, drove my most active months (+2,966 steps per work day)
-- [Happiness vs. Income](https://github.com/nweger05/happiness-vs-income): what GDP does and doesn't explain across 144 countries
+[**Apple Health Step Analysis**](https://github.com/nweger05/apple-health-step-analysis): I built a five-step Python pipeline to study 14 months of my own step data. My work schedule, not the weather, explained most of my active months, and work days added about 2,966 steps (95% CI: 2,284–3,634).
 
 **Tools:** Python (pandas, scikit-learn, statsmodels), R (tidyverse), SQL, Tableau
 
